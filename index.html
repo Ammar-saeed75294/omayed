@@ -130,6 +130,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
 </style>
+<style>
+footer .ammar-contact{display:block;padding-top:6px;padding-bottom:30px;margin-bottom:28px;border-bottom:1px solid var(--line);font-family:"IBM Plex Sans",system-ui,sans-serif}
+.ammar-contact .contact-kicker{margin:0 0 6px;color:var(--moss);font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.ammar-contact h2{margin:0;color:var(--ink);font-family:"Source Serif 4",Georgia,serif;font-size:clamp(1.65rem,4vw,2.25rem);line-height:1.15}
+.ammar-contact .contact-role{margin:6px 0 20px;color:var(--muted);font-size:1rem}
+.ammar-contact .contact-links{display:flex;flex-wrap:wrap;gap:10px}
+.ammar-contact .contact-links a{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-size:.92rem;font-weight:600;line-height:1;text-decoration:none;box-shadow:0 2px 8px rgba(32,38,27,.06);transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.ammar-contact .contact-links a:hover,.ammar-contact .contact-links a:focus-visible{transform:translateY(-1px);border-color:var(--moss);background:#eef1e7;outline:none}
+.ammar-contact .contact-icon{font-size:1rem;line-height:1}
+.ammar-contact .linkedin-logo{display:inline-flex;width:18px;height:18px;flex:0 0 18px}
+.ammar-contact .linkedin-logo svg{display:block;width:18px;height:18px}
+@media(max-width:640px){.ammar-contact .contact-links a{flex:1 1 calc(50% - 10px);justify-content:center;padding:12px 10px}.ammar-contact .contact-links a:last-child{flex-basis:100%}}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -276,6 +289,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 </main>
 
 <footer>
+  <div class="wrap ammar-contact" aria-labelledby="ammar-contact-title">
+    <p class="contact-kicker">Contact</p>
+    <h2 id="ammar-contact-title">Ammar Saeed</h2>
+    <p class="contact-role">GIS Specialist · GIS Developer</p>
+    <nav class="contact-links" aria-label="Contact Ammar Saeed">
+      <a href="https://wa.me/201201782728" target="_blank" rel="noopener"><span class="contact-icon" aria-hidden="true">💬</span>WhatsApp</a>
+      <a href="mailto:amaarpop838@gmail.com"><span class="contact-icon" aria-hidden="true">✉️</span>Email</a>
+      <a href="https://www.linkedin.com/in/ammar-saeed-15669a173/" target="_blank" rel="noopener"><span class="linkedin-logo" aria-hidden="true"><svg viewBox="0 0 24 24" role="img"><rect width="24" height="24" rx="4" fill="#0a66c2"/><path fill="#fff" d="M6.94 8.98H4.06V20h2.88V8.98ZM5.5 7.63a1.67 1.67 0 1 0 0-3.34 1.67 1.67 0 0 0 0 3.34Zm5.16 6.13c0-1.17.58-1.91 1.52-1.91.83 0 1.2.56 1.2 1.91V20h2.88v-6.72c0-2.88-1.54-4.22-3.59-4.22a3.88 3.88 0 0 0-3.01 1.55V8.98H6.78c.04.81 0 11.02 0 11.02h2.88v-6.24Z"/></svg></span>LinkedIn</a>
+      <a href="https://ammar-saeed75294.github.io/" target="_blank" rel="noopener"><span class="contact-icon" aria-hidden="true">🌐</span>Portfolio</a>
+    </nav>
+  </div>
   <div class="wrap">
     <span>Omayed Protected Area · Matrouh Governorate, Egypt</span>
     <span>Analysis CRS · UTM 35N (EPSG:32635)</span>
