@@ -1,0 +1,24 @@
+{
+  "name": "Omayed Change Detection",
+  "short_name": "Omayed",
+  "description": "Vegetation-cover change in the Omayed Biosphere Reserve, 1990-2020.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9eee6",
+  "theme_color": "#42584a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
